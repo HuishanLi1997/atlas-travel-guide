@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="atlas-theme">
+  <head>
+    <link rel="stylesheet" href="/assets/atlas-theme.css">
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>真实旅游攻略 - 避坑排雷指南</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background: #f5f7fa; color: #333; }
+    </style>
+  </head>
+  <body>
+    <script>
+    (function(){
+      if(document.querySelector('.atlas-nav')) return;
+      var nav = document.createElement('nav');
+      nav.className = 'atlas-nav';
+      nav.innerHTML = '<div class="atlas-nav-inner"><a href="/" class="atlas-nav-logo">ATLAS</a><div class="atlas-nav-links"><a href="/">首页</a><a href="https://github.com/atlas" target="_blank">GitHub</a><button class="atlas-theme-toggle" onclick="AtlasTheme.toggle()" title="切换主题">🌙</button></div></div>';
+      document.body.insertBefore(nav, document.body.firstChild);
+      var spacer = document.createElement('div');
+      spacer.style.height = '60px';
+      document.body.insertBefore(spacer, nav.nextSibling);
+    })();
+    </script>
+    <div id="app"></div>
+    <footer class="atlas-footer"><div class="atlas-footer-inner"><p style="margin-bottom:8px;"><a href="https://beian.miit.gov.cn/" target="_blank">陕ICP备2026008411号</a></p><p>Copyright &copy; 2016-2026 Atlas. All rights reserved.</p></div></footer>
+    <script src="/assets/atlas-theme.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
